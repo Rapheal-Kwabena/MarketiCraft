@@ -1,0 +1,56 @@
+$ cd /workspace/shadcn-ui
+$ ls -la
+
+total 1951
+drwxr-xr-x  87 root root 606208 Jul 23 11:54 .
+drwxr-xr-x 141 root root 835584 Jul 23 11:54 ..
+-rw-r--r--   1 root root    253 Jun 16 08:19 .gitignore
+drwxr-xr-x   3 root root   8192 Jun 16 08:19 .mgx
+-rw-r--r--   1 root root   1138 Jun 16 08:19 README.md
+-rw-r--r--   1 root root    414 Jun 16 08:19 components.json
+-rw-r--r--   1 root root    789 Jun 16 08:19 eslint.config.js
+-rw-r--r--   1 root root    653 Jul 15 23:45 index.html
+drwxr-xr-x   3 root root     19 Jul 23 11:55 node_modules
+-rw-r--r--   1 root root   2776 Jul 15 23:45 package.json
+-rw-r--r--   1 root root 184790 Jul 22 07:33 pnpm-lock.yaml
+-rw-r--r--   1 root root     80 Jun 16 08:19 postcss.config.js
+drwxr-xr-x   4 root root  12288 Jun 16 08:19 public
+drwxr-xr-x  66 root root 335872 Jun 16 08:19 src
+-rw-r--r--   1 root root   2836 Jun 16 08:19 tailwind.config.ts
+-rw-r--r--   1 root root    818 Jun 16 08:19 template_config.json
+-rw-r--r--   1 root root    652 Jun 16 08:19 tsconfig.app.json
+-rw-r--r--   1 root root    381 Jun 16 08:19 tsconfig.json
+-rw-r--r--   1 root root    481 Jun 16 08:19 tsconfig.node.json
+-rw-r--r--   1 root root    430 Jul 15 23:45 vite.config.ts
+$ mkdir -p public/assets/templates
+
+$ pnpm install react-hook-form zod @hookform/resolvers framer-motion date-fns
+
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Progress: resolved 1, reused 1, downloaded 0, added 0
+Progress: resolved 70, reused 69, downloaded 1, added 0
+Progress: resolved 173, reused 172, downloaded 1, added 0
+Progress: resolved 349, reused 347, downloaded 1, added 0
+Progress: resolved 399, reused 390, downloaded 3, added 0
+Progress: resolved 439, reused 394, downloaded 3, added 0
+ WARN  1 deprecated subdependencies found: rollup-plugin-terser@7.0.2
+Packages: +3
++++
+Progress: resolved 492, reused 415, downloaded 3, added 3, done
+
+dependencies:
++ framer-motion 12.23.7
+
+Done in 10.9s
+$ pnpm run lint
+
+
+> shadcnui@ lint /workspace/shadcn-ui
+> eslint --quiet ./src
+
+$ ls -la public/assets
+
+total 600
+drwxr-xr-x  3 root root   8192 Jul 23 12:08 .
+drwxr-xr-x 13 root root 602112 Jul 23 12:08 ..
+drwxr-xr-x  2 root root   4096 Jul 23 12:08 templates
